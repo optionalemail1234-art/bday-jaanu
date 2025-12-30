@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      text-align: center;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 2.8em;
+      color: #fff;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      margin: 30px 0;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    .heart {
+      font-size: 3em;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    footer {
+      margin-top: 40px;
+      color: white;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Happy Birthday, My Love 🎉</h1>
+    <div class="heart">❤️</div>
+
+    <div class="card">
+      <h2>To You</h2>
+      <p>
+        Today isn’t just your birthday.  
+        It’s the day i world got someone who makes my life brighter.
+      </p>
+      <p>
+        Thank you for being you — your smile, your kindness,
+        your way of making everything feel better.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Our Memories</h2>
+      <p>
+        From small conversations to unforgettable moments,
+        every memory with you means more than you know.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>A Promise</h2>
+      <p>
+        I promise to support you, respect you,
+        and always care for you — today and always.
+      </p>
+    </div>
+
+    <footer>
+      Made with ❤️ just for you  
+      <br>— Rickuu
+    </footer>
+  </div>
+
+</body>
+</html>
